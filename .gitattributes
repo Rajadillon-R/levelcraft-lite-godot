@@ -1,0 +1,7 @@
+# Normalize line endings
+* text=auto eol=lf
+
+# Export only addons/ when downloaded via GitHub archive / Godot Asset Library
+/** export-ignore
+/addons !export-ignore
+/addons/** !export-ignore
